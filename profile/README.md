@@ -9,14 +9,14 @@ Software repositories for the **Center of Excellence Biomedical & Healthcare Tec
 
 ## Repositories
 
-| Repository | Purpose | Visibility |
-| --- | --- | --- |
-| [`landing_page`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/landing_page) | Public landing page and CoE BHT web (Next.js) | Public |
-| [`nexus-frontend`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/nexus-frontend) | BHT-Nexus web workspace and content editor (Next.js) | Public |
-| `nexus-backend` | API server, authentication, review workflow, and KM tracking (NestJS) | Private |
-| `nexus-worker` | Document RAG and research profile scraper workers (Python) | Private |
-| `nexus-deployment` | Rootless Podman pod definition, scripts, and smoke checks | Private |
-| `nexus-documentation` | Technical documentation and software requirements specification | Private |
+| Repository | Purpose |
+|---|---|
+| [`landing_page`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/landing_page) | Public landing page and CoE BHT web (Next.js) |
+| [`nexus-frontend`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/nexus-frontend) | BHT-Nexus web workspace and content editor (Next.js) |
+| `nexus-backend` | API server, authentication, review workflow, and KM tracking (NestJS) |
+| `nexus-worker` | Document RAG and research profile scraper workers (Python) |
+| `nexus-deployment` | Rootless Podman pod definition, scripts, and smoke checks |
+| `nexus-documentation` | Technical documentation and software requirements specification |
 
 ## Links
 
