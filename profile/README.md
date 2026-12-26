@@ -1,25 +1,10 @@
 # CoE BHT Command Center
 
-Software repositories for the **Center of Excellence Biomedical & Healthcare Technology (CoE BHT)**, Telkom University.
+Software repositories for the **Center of Excellence Biomedical & Healthcare Technology (CoE BHT)** at Telkom University, Bandung.
 
-## Applications
+CoE BHT focuses on Digital Health, Social, and Wellness across intelligent biomedical engineering, digital healthcare systems, and psychological well-being.
 
-- **CoE BHT Web** ([`landing_page`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/landing_page)): public landing page and bilingual site for CoE BHT, live at [coe-bht.vercel.app](https://coe-bht.vercel.app).
-- **BHT-Nexus**: performance monitoring dashboard and research automation workspace for CoE BHT.
+## Projects
 
-## Repositories
-
-| Repository | Purpose |
-|---|---|
-| [`landing_page`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/landing_page) | Public landing page and CoE BHT web (Next.js) |
-| [`nexus-frontend`](https://github.com/TelU-CoE-BHT-Command-Center-Internship/nexus-frontend) | BHT-Nexus web workspace and content editor (Next.js) |
-| `nexus-backend` | API server, authentication, review workflow, and KM tracking (NestJS) |
-| `nexus-worker` | Document RAG and research profile scraper workers (Python) |
-| `nexus-deployment` | Rootless Podman pod definition, scripts, and smoke checks |
-| `nexus-documentation` | Technical documentation and software requirements specification |
-
-## Links
-
-- Website: [coe-bht.telkomuniversity.ac.id](https://coe-bht.telkomuniversity.ac.id/)
-- Live Landing Page: [coe-bht.vercel.app](https://coe-bht.vercel.app)
-- Contact: `coe.bht@telkomuniversity.ac.id`
+- **CoE BHT Web**: public website and information portal for CoE BHT.
+- **BHT-Nexus**: performance monitoring dashboard and research workspace for CoE BHT.
